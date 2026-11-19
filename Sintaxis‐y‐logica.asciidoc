@@ -1,0 +1,33 @@
+
+---
+
+#### 📄 Página 2: `Sintaxis-y-Logica` (Diccionario Simbólico y Reglas)
+
+Crea una segunda página llamada exactamente **`Sintaxis-y-Logica`** y pega este código:
+
+```markdown
+# 🧩 Sintaxis Simbólica y Lógica Modal
+
+Cada concepto almacenado en `base_cognitiva_tokenizada.json` está encapsulado mediante una gramática estructural estricta para evitar ambigüedades y reducir el conteo de tokens[span_6](start_span)[span_6](end_span).
+
+---
+
+## 🔣 Diccionario de Símbolos Base
+
+| Símbolo | ID | Función Estructural | Ejemplo de Uso |
+| :---: | :---: | :--- | :--- |
+| **`#`** | `SIM-01` | Define un encabezado o etiqueta de bloque[span_7](start_span)[span_7](end_span). | `# De_Morgan_1`[span_8](start_span)[span_8](end_span) |
+| **`[]`** | `SIM-02` | Crea una capa de aislamiento o encapsulamiento[span_9](start_span)[span_9](end_span). | `[ bloque_aislado ]` |
+| **`$`** | `SIM-03` | Ancla un valor absoluto inmutable. | `$ley ["..."]` |
+| **`&`** | `SIM-12` | Conjunción lógica: anida variantes o capas simultáneas. | `capa_1 & capa_2` |
+
+---
+
+## ⚖️ Leyes Lógicas y Sistemas Modales Implementados
+
+```mermaid
+graph LR
+    L1[LEY-01: De Morgan 1] --> S1["-(p & q) = (-p + -q)"]
+    L2[LEY-02: De Morgan 2] --> S2["-(p + q) = (-p & -q)"]
+    L10[LEY-10: Modus Ponens] --> S3["p -> q, dado p => concluye q"]
+    SIS5[SIS-05: Sistema S5] --> S4["R: Reflexiva, Transitiva y Simétrica"]
