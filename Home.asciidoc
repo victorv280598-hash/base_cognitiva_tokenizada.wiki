@@ -1,0 +1,32 @@
+# 🧠 Sistema Cognitivo LLM — Núcleo Aislado de Mínima Acción
+
+Bienvenido a la documentación oficial del repositorio **`base_cognitiva_tokenizada`**. Este proyecto implementa una arquitectura determinista de **costo computacional cercano a cero**, diseñada para almacenar, aislar y consultar conceptos pre-tokenizados sin depender de inferencia pesada en la nube.
+
+---
+
+## 📐 Fundamento Físico y Cognitivo
+
+El motor de búsqueda y enrutamiento aplica el **Principio de Mínima Acción** para minimizar el consumo energético y de memoria en cada consulta:
+
+$$\delta \int_{-\infty}^{\infty} e^{\frac{i}{\hbar} S} \mathcal{D}x = 0$$
+
+* **Acción Computacional ($S$):** Se calcula mediante $S = \text{Costo}_{\text{tokens}} \cdot (1 + H)$, donde $H$ representa la entropía (incertidumbre) de la consulta.
+* **Optimización ($\delta S \to 0$):** El sistema selecciona siempre la ruta determinista más corta (Sistema 1) y detiene cualquier ejecución si no existe intersección de tokens ($A \cap B$)[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span).
+
+---
+
+## 🔄 Diagrama de Arquitectura del Flujo
+
+```mermaid
+flowchart TD
+    A[🔎 Pregunta del Usuario] --> B{🛡️ Control Inhibitorio}
+    B -- Consulta vacía --> C[🛑 Ejecución Detenida]
+    B -- Consulta válida --> D[✂️ Tokenizador Regex O_n]
+    D --> E[(📦 Base Aislada JSON)]
+    E --> F[🔗 Intersección A ∩ B]
+    F -- Sin coincidencias --> G[⚡ DETENIDO_AHORRO: Cero gasto]
+    F -- Coincidencias --> H[📐 Cálculo Acción S y Entropía H]
+    H --> I{H <= 0.65?}
+    I -- Sí --> J[✅ SISTEMA_1_OPTIMO]
+    I -- No --> K[⚠️ SISTEMA_1_BAJA_COINCIDENCIA]
+url[text]
