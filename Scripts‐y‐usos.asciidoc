@@ -1,0 +1,40 @@
+---
+
+#### 📄 Página 3: `Scripts-y-Uso` (Documentación Técnica de Python)
+
+Crea una tercera página llamada exactamente **`Scripts-y-Uso`** y pega este código:
+
+```markdown
+# ⚙️ Manual Técnico de Scripts (Python Puro)
+
+Todo el ecosistema está desarrollado utilizando exclusivamente librerías estándar de Python (`urllib`, `json`, `re`, `cmath`, `datetime`) para garantizar **cero dependencias externas** y ejecución instantánea desde dispositivos móviles.
+
+---
+
+## 📂 Archivos del Repositorio
+
+1. **`base_cognitiva_tokenizada.json`**: Almacén de datos con metadatos de autoría, umbrales globales y diccionario de `conceptos_aislados`.
+2. **`consultar_github.py`**: Motor de lectura remota (vía URL *Raw*) que tokeniza consultas y aplica la fórmula de mínima acción ($\delta S = 0$)[span_12](start_span)[span_12](end_span).
+3. **`agregar_concepto.py`**: Asistente interactivo por consola para insertar nuevos conceptos y generar sus `tokens_unicos` automáticamente.
+
+---
+
+## 🔧 Parámetros Ajustables en el Código
+
+Puedes modificar las constantes al inicio de `consultar_github.py` según tus necesidades:
+
+* `URL_BASE_GITHUB`: Apunta directamente a la rama `main` de `victorv280598-hash/base_cognitiva_tokenizada`[span_13](start_span)[span_13](end_span).
+* `UMBRAL_ENTROPIA = 0.65`: Nivel máximo de incertidumbre permitido para clasificar una respuesta como óptima[span_14](start_span)[span_14](end_span).
+* `H_BARRA_COMPUTACIONAL = 1.0`: Factor de escala para el cálculo de la amplitud de fase compleja $e^{\frac{i}{\hbar}S}$[span_15](start_span)[span_15](end_span).
+* `PATRON_TOKENS = r'[\w-]+|[#$&\[\]]'`: Expresión regular que extrae palabras y conserva tus símbolos sintácticos intactos.
+
+---
+
+## ▶️ Ejecución Rápida desde Móvil (GitHub Codespaces)
+
+```bash
+# 1. Consultar conceptos aislados sin gasto de inferencia
+python consultar_github.py
+
+# 2. Agregar nuevos conceptos tokenizados al JSON
+python agregar_concepto.py
